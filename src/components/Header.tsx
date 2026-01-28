@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 const Header: React.FC = () => {
     return (
@@ -9,13 +10,14 @@ const Header: React.FC = () => {
                 </div>
 
                 <nav className="header-nav" style={{ display: 'flex', gap: '2rem', alignItems: 'center' }}>
-                    <a href="#about" style={{ fontWeight: 600 }}>About</a>
-                    <a href="#mind" style={{ fontWeight: 600 }}>Mind</a>
-                    <a href="#body" style={{ fontWeight: 600 }}>Body</a>
-                    <a href="#soul" style={{ fontWeight: 600 }}>Soul</a>
-                    <a href="#offers" style={{ fontWeight: 600 }}>Offers</a>
-                    <a href="#contact" style={{ fontWeight: 600 }}>Contact</a>
-                    <a href="#team" style={{ fontWeight: 600 }}>Team</a>
+                    <Link to="/" style={{ fontWeight: 600 }}>Home</Link>
+                    <a href="/#about" style={{ fontWeight: 600 }}>About</a>
+                    <a href="/#mind" style={{ fontWeight: 600 }}>Mind</a>
+                    <a href="/#body" style={{ fontWeight: 600 }}>Body</a>
+                    <a href="/#soul" style={{ fontWeight: 600 }}>Soul</a>
+                    <a href="/#offers" style={{ fontWeight: 600 }}>Offers</a>
+                    <a href="/#contact" style={{ fontWeight: 600 }}>Contact</a>
+                    <Link to="/team" style={{ fontWeight: 600 }}>Team</Link>
 
                     <a
                         href="https://wa.me/971562050833"
