@@ -33,18 +33,14 @@ const Team: React.FC = () => {
 
                     <div>
                         <h3 style={{ fontSize: '28px', marginBottom: '0.5rem', color: 'var(--accent-green)' }}>Sandhya Vijayadas</h3>
-                        <p style={{ fontStyle: 'italic', color: 'var(--text-secondary)', marginBottom: '2rem', fontSize: '18px' }}>Founder & Reiki Master</p>
+                        <p style={{ fontStyle: 'italic', color: 'var(--text-secondary)', marginBottom: '2rem', fontSize: '18px' }}>Founder & Lead Instructor</p>
 
                         <div style={{ textAlign: 'left', lineHeight: '1.8', color: 'var(--text-primary)', maxWidth: '800px', margin: '0 auto', fontSize: '16px' }}>
                             <p style={{ marginBottom: '1.5rem' }}>
-                                Nature Universal Yoga Centre is a wellness space founded by Sandhya Vijayadas, created from a deep personal journey in holistic healing and wellness. As a qualified Reiki Master and a practitioner trained in multiple therapeutic modalities, Sandhya’s passion for conscious living and inner balance led to the birth of this center.
-                            </p>
-                            <p style={{ marginBottom: '1.5rem' }}>
-                                Nature Universal Yoga Centre believes in the power of community, connection, and conscious growth. This space is dedicated to supporting and encouraging wellness practitioners, instructors, and individuals who seek a deeper connection with themselves through yoga and holistic practices.
+                                With over 15 years of experience in Hatha and Vinyasa yoga, Sandhya founded Nature Universal Yoga Center with a vision to bring holistic healing to the Dubai community. Her teaching style blends traditional wisdom with modern anatomical understanding, ensuring a safe and transformative practice for all.
                             </p>
                             <p style={{ fontWeight: 500, fontStyle: 'italic', textAlign: 'center', marginTop: '2rem', fontSize: '18px', color: 'var(--accent-green)' }}>
-                                "Nature Universal Yoga Centre would love to be a part of your growth journey.
-                                We invite you to come explore, experience, and evolve with us."
+                                "Yoga is not just about flexibility of the body, but the flexibility of the mind. My mission is to help every student discover their own inner strength and peace."
                             </p>
                         </div>
                     </div>
